@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HERO BANK – UMKM Semi Digital</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+
+
+<style>
+*{box-sizing:border-box;}
+body{margin:0;font-family:'Poppins',sans-serif;min-height:100vh;background:linear-gradient(180deg,#020617 0%,#020617 20%,#0f172a 40%,#1e3a8a 65%,#38bdf8 85%,#ffffff 100%);} 
+body::before{content:"";position:fixed;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px),linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);background-size:60px 60px;pointer-events:none;}
+.hero{
+  text-align:center;
+  padding:90px 20px 70px;
+  color:white;
+  position:relative;
+  overflow:hidden;
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  top:-80px;
+  left:-80px;
+  width:260px;
+  height:260px;
+  background:radial-gradient(circle,#38bdf8,transparent 70%);
+  opacity:.25;
+  border-radius:50%;
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  bottom:-100px;
+  right:-100px;
+  width:320px;
+  height:320px;
+  background:radial-gradient(circle,#1e40af,transparent 70%);
+  opacity:.25;
+  border-radius:50%;
+}
+.hero h1{font-family:'Orbitron',sans-serif;font-size:54px;letter-spacing:6px;margin:0;text-shadow:0 0 30px rgba(56,189,248,.9);} 
+.hero p{opacity:.9;margin-top:12px;}
+.hero .small-text{
+  font-size:16px;
+  color:whitw;
+  margin-top:5px;
+  font-weight:400;
+  font-family:'Playfair Display', serif;
+  letter-spacing:1px;
+  font-style:italic;
+}
+
+.card{max-width:980px;margin:30px auto;padding:40px;background:linear-gradient(135deg,#ffffff,#f0f9ff);border-radius:30px;box-shadow:0 45px 90px rgba(0,0,0,.45);animation:fade .4s ease;} 
+.hidden{display:none;} 
+@keyframes fade{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+h2{color:#1e40af;margin-top:0;} 
+label{font-weight:600;margin-top:15px;display:block;} 
+input,textarea,select{width:100%;padding:12px;border-radius:14px;border:1px solid #cbd5e1;margin-top:8px;} 
+.row{display:grid;grid-template-columns:1fr 1fr;gap:20px;} 
+.buttons{display:flex;justify-content:space-between;margin-top:30px;} 
+button{border:none;padding:14px 38px;border-radius:40px;font-weight:600;cursor:pointer;} 
+.primary{background:linear-gradient(to right,#1e40af,#38bdf8);color:white;} 
+.secondary{background:#e5e7eb;} 
+button:hover{opacity:.9}
+.loader{width:70px;height:70px;border:6px solid #dbeafe;border-top:6px solid #2563eb;border-radius:50%;animation:spin 1s linear infinite;margin:30px auto;} 
+@keyframes spin{100%{transform:rotate(360deg);}}
+.status-box{background:#f8fbff;border-left:6px solid #2563eb;padding:24px;border-radius:18px;font-size:18px;} 
+.thankyou h2{font-size:30px;} 
+.thankyou p{font-size:18px;} 
+.thankyou strong{display:block;margin-top:10px;} 
+.contact-box{background:linear-gradient(135deg,#ffffff,#eff6ff);padding:32px;border-radius:22px;box-shadow:inset 0 0 0 2px #dbeafe;} 
+.agreement{margin-top:15px;text-align:left;}
+.agreement label{display:inline-flex;align-items:center;gap:8px;font-weight:500;margin:0;}
+.agreement input{width:auto;}
+.estimate{margin-top:15px;padding:12px 16px;background:#e0f2fe;border-radius:12px;color:#0c4a6e;font-size:14px;} 
+footer{text-align:center;color:#1e3a8a;padding:25px;font-size:14px;}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <!-- Decorative finance icons tetap utuh -->
+  <div style="position:absolute;top:30px;left:12%;font-size:34px;opacity:.25;">💰</div>
+  <div style="position:absolute;top:60px;right:18%;font-size:30px;opacity:.25;">🏦</div>
+  <div style="position:absolute;top:120px;left:22%;font-size:28px;opacity:.25;">📊</div>
+  <div style="position:absolute;top:150px;right:28%;font-size:26px;opacity:.25;">💳</div>
+  <div style="position:absolute;bottom:40px;left:18%;font-size:32px;opacity:.25;">📈</div>
+  <div style="position:absolute;bottom:30px;right:15%;font-size:34px;opacity:.25;">🪙</div>
+
+  <h1>WEB HERO BANK</h1>
+  <p>UMKM Financing System – Semi Digital Technology</p>
+  <p class="small-text">Producted by Bank Hero</p>
+</div>
+
+<div class="card" id="p1" style="text-align:center;position:relative;overflow:hidden;">
+<h2 style="font-size:34px;font-family:'Orbitron',sans-serif;margin-bottom:10px;">Pengajuan Kredit UMKM</h2>
+<p style="font-size:18px;color:#1e3a8a;margin-top:0;">Cepat • Tanpa Antri • Semi Digital</p>
+
+<div style="margin:30px auto;max-width:520px;display:grid;gap:15px;">
+<div style="background:#eff6ff;padding:18px;border-radius:16px;display:flex;gap:12px;align-items:center;">
+<span style="font-size:26px;">⚡</span>
+<div style="text-align:left;">
+<strong>Proses Cepat</strong>
+<p style="margin:4px 0 0;font-size:14px;">Pengajuan awal dilakukan online, tanpa harus datang dan mengantri di bank.</p>
+</div>
+</div>
+<div style="background:#f0f9ff;padding:18px;border-radius:16px;display:flex;gap:12px;align-items:center;">
+<span style="font-size:26px;">📱</span>
+<div style="text-align:left;">
+<strong>Isi Data dari Mana Saja</strong>
+<p style="margin:4px 0 0;font-size:14px;">Cukup isi data melalui website, proses lebih praktis dan hemat waktu.</p>
+</div>
+</div>
+<div style="background:#e0f2fe;padding:18px;border-radius:16px;display:flex;gap:12px;align-items:center;">
+<span style="font-size:26px;">🏦</span>
+<div style="text-align:left;">
+<strong>Survey Tetap Aman</strong>
+<p style="margin:4px 0 0;font-size:14px;">Verifikasi dan keputusan tetap dilakukan oleh pihak bank secara resmi.</p>
+</div>
+</div>
+</div>
+
+<div class="agreement">
+  <label>
+    <input type="checkbox" id="agree">
+    Saya menyetujui <span style="color:#1e40af;cursor:pointer;text-decoration:underline;" onclick="toggleTerms()">Syarat & Ketentuan</span>
+  </label>
+</div>
+
+<div id="termsBox" style="display:none;margin-top:15px;background:#f8fbff;border:1px solid #dbeafe;padding:15px;border-radius:12px;text-align:left;font-size:14px;">
+<ul style="margin:0;padding-left:18px;">
+<li>Pengajuan dilakukan oleh pelaku UMKM yang memiliki usaha aktif.</li>
+<li>Seluruh data dan dokumen diinput secara online melalui website.</li>
+<li>Data yang diberikan harus benar dan dapat dipertanggungjawabkan.</li>
+<li>Verifikasi fisik dan keputusan pembiayaan tetap dilakukan oleh pihak bank.</li>
+<li>Pengajuan dapat ditolak apabila tidak memenuhi kriteria awal.</li>
+</ul>
+</div>
+
+<div class="buttons">
+<div></div>
+<button class="primary" onclick="nextFromWelcome()">Mulai Pengajuan</button>
+</div>
+</div>
+
+<div class="card hidden" id="p2">
+<h2>1. Data Identitas Nasabah</h2>
+<label>Nama Lengkap</label><input id="nama">
+<label>NIK</label><input type="number">
+<label>Nomor HP</label><input id="hp">
+<label>Preferensi Kontak</label>
+<select id="contactPref">
+<option value="email">Email</option>
+<option value="whatsapp">WhatsApp</option>
+</select>
+<div id="emailGroup">
+<label>Email</label>
+<input type="email" id="email" placeholder="contoh@email.com">
+</div>
+
+<div id="waGroup" class="hidden">
+<label>Nomor WhatsApp</label>
+<input id="wa" placeholder="08xxxxxxxxxx">
+<small style="color:#b91c1c;display:block;margin-top:6px;">
+Perhatian: Bank tidak pernah meminta kode OTP atau PIN melalui WhatsApp.
+</small>
+</div>
+<h2>2. Data Usaha</h2>
+<div class="row">
+<div><label>Jenis Usaha</label><input></div>
+<div><label>Lama Usaha (tahun)</label><input type="number"></div>
+</div>
+<label>Lokasi Usaha</label><textarea></textarea>
+<label>Estimasi Omzet / Bulan</label>
+<select>
+<option>&lt; Rp 5 juta</option>
+<option>Rp 5 – 10 juta</option>
+<option>Rp 10 – 25 juta</option>
+<option>&gt; Rp 25 juta</option>
+</select>
+<label>Kebutuhan Pembiayaan</label><input>
+<h2>3. Upload Dokumen</h2>
+
+<label>Upload KTP</label>
+<input type="file" id="ktp" accept="image/*,.pdf">
+
+<label>Foto Tempat Usaha</label>
+<input type="file" id="usaha" accept="image/*">
+
+<label>Catatan Penjualan</label>
+<input type="file" id="penjualan" accept="image/*,.pdf">
+
+<label>Rekening Koran (jika ada)</label>
+<input type="file" id="rekening" accept="image/*,.pdf">
+
+<small style="display:block;margin-top:8px;color:#475569;">
+Format: JPG, PNG, atau PDF. Maksimal 5MB.
+</small>
+
+<div class="estimate">Estimasi waktu keputusan pengajuan: <strong>2 – 5 hari kerja</strong> setelah survey dilakukan.</div>
+<div class="buttons">
+<button class="secondary" onclick="go('p1')">Back</button>
+<button class="primary" onclick="submitApp()">Ajukan Pembiayaan</button>
+</div>
+</div>
+
+<div class="card hidden" id="p3">
+<h2>Status Pengajuan</h2>
+<div class="status-box" id="statusText">Status: <strong>MENUNGGU VERIFIKASI</strong></div>
+<div class="loader" id="loader"></div>
+</div>
+
+<div class="card hidden" id="p5">
+<div class="thankyou">
+<h2>Terima Kasih</h2>
+<p>Pengajuan Anda telah tercatat.</p>
+<strong>Silakan cek email atau WhatsApp secara berkala.</strong>
+</div>
+<div class="buttons">
+<div></div>
+<button class="primary" onclick="sendWhatsApp()">Contact Person</button>
+</div>
+</div>
+
+<div class="card hidden" id="p6">
+<h2>Customer Service Contact</h2>
+<div class="contact-box">
+<p>📞 Call: 021 66352790</p>
+<p>📧 Email: HerobankCS@gmail.com</p>
+<p>💬 WhatsApp: 0821-1165-3289</p>
+<p>Silakan hubungi contact di atas jika ada pertanyaan.</p>
+</div>
+<div class="buttons">
+<button class="secondary" onclick="go('p5')">Back</button>
+</div>
+</div>
+
+<footer>© 2026 HERO BANK – Digital Lending Platform</footer>
+
+<script>
+function go(id){
+  document.querySelectorAll('.card').forEach(c=>c.classList.add('hidden'));
+  document.getElementById(id).classList.remove('hidden');
+}
+
+function toggleTerms(){
+  const box = document.getElementById('termsBox');
+  box.style.display = box.style.display === 'none' ? 'block' : 'none';
+}
+
+function nextFromWelcome(){
+  const agree = document.getElementById('agree');
+  if(!agree.checked){
+    alert('Silakan centang persetujuan syarat dan ketentuan terlebih dahulu.');
+    return;
+  }
+  go('p2');
+}
+
+function updateContactField(){
+  const pref = document.getElementById('contactPref').value;
+  const emailGroup = document.getElementById('emailGroup');
+  const waGroup = document.getElementById('waGroup');
+
+  if(pref === 'whatsapp'){
+    emailGroup.classList.add('hidden');
+    waGroup.classList.remove('hidden');
+  } else {
+    waGroup.classList.add('hidden');
+    emailGroup.classList.remove('hidden');
+  }
+}
+
+function submitApp(){
+  go('p3');
+  const pref = document.getElementById('contactPref').value;
+  setTimeout(function(){
+    let notifText = '';
+    if(pref === 'whatsapp'){
+      notifText = 'Link penjadwalan survey akan dikirim melalui WhatsApp.';
+    } else {
+      notifText = 'Link penjadwalan survey akan dikirim melalui email.';
+    }
+    document.getElementById('statusText').innerHTML =
+      'Status: <strong>VERIFIKASI BERHASIL</strong><br><small>' + notifText + '</small>';
+    document.getElementById('loader').style.display='none';
+   setTimeout(function(){
+  go('p5');
+},10000);
+  },3000);
+}
+
+function sendWhatsApp(){
+  const message = encodeURIComponent('Halo HERO BANK, saya ingin menghubungi customer service terkait pengajuan pembiayaan.');
+  window.open('https://wa.me/6282111653289?text=' + message, '_blank');
+  go('p6');
+}
+
+/* SIMPLE TESTS */
+window.addEventListener('load', function(){
+  const prefSelect = document.getElementById('contactPref');
+  if(prefSelect){
+    prefSelect.addEventListener('change', updateContactField);
+    updateContactField();
+  }
+  console.assert(typeof nextFromWelcome === 'function', 'nextFromWelcome should exist');
+  console.assert(typeof submitApp === 'function', 'submitApp should exist');
+  console.assert(document.getElementById('p1'), 'Page 1 should exist');
+});
+</script>
+</body>
+</html>
